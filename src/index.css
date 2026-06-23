@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f5f5;
+}
+body {
+  background: var(--background);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.card button {
+  background: var(--primary);
+}
+
+.card button:hover {
+  background: var(--primary-hover);
+}
+
+.remove-btn {
+  background: var(--danger);
+}
